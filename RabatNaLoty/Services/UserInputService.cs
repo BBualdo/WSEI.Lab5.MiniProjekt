@@ -69,4 +69,9 @@ public class UserInputService
 
         return _boolParser.Parse(input!);
     }
+
+    public DateTime GetRaportDate()
+    {
+        return _now;
+    }
 }
